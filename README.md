@@ -1,8 +1,8 @@
 # Awesome AI
 
-A personal, categorized index of 610 AI projects: agent frameworks, coding agents, skills, sandboxes, memory and retrieval, tools, models, formal verification, languages and compilers. Each project section is sorted by GitHub stars.
+A personal, categorized index of 611 AI projects: agent frameworks, coding agents, skills, sandboxes, memory and retrieval, tools, models, formal verification, languages and compilers. Each project section is sorted by GitHub stars.
 
-_Last generated 2026-11-10. Star counts are a snapshot._
+_Last generated 2026-12-20. Star counts are a snapshot._
 
 ## Contents
 
@@ -47,14 +47,14 @@ _Last generated 2026-11-10. Star counts are a snapshot._
   - [Document parsing, OCR & extraction](#document-parsing-ocr--extraction) (8)
   - [Visual & audio production tools](#visual--audio-production-tools) (7)
   - [Native UI frameworks for agent apps](#native-ui-frameworks-for-agent-apps) (1)
-- [Models, inference & LLM access](#models-inference--llm-access) (124)
+- [Models, inference & LLM access](#models-inference--llm-access) (125)
   - [LLM inference engines & serving](#llm-inference-engines--serving) (17)
   - [Local model runners & desktop AI](#local-model-runners--desktop-ai) (10)
   - [ML frameworks, training & fine-tuning](#ml-frameworks-training--fine-tuning) (9)
   - [Open model releases & research code](#open-model-releases--research-code) (6)
   - [Speech, voice & dictation](#speech-voice--dictation) (45)
   - [Vision, video & image models](#vision-video--image-models) (9)
-  - [LLM gateways, routers & model catalogs](#llm-gateways-routers--model-catalogs) (15)
+  - [LLM gateways, routers & model catalogs](#llm-gateways-routers--model-catalogs) (16)
   - [LLM app utilities & typed AI functions](#llm-app-utilities--typed-ai-functions) (7)
   - [AI learning & reference](#ai-learning--reference) (6)
 - [Formal methods & verification](#formal-methods--verification) (6)
@@ -961,6 +961,7 @@ Gateways, routers and proxies that unify LLM providers and subscriptions, plus m
 | [bitrouter/bitrouter](https://github.com/bitrouter/bitrouter) | 235 | 2026-03-06 | Local OpenAI-compatible model router written in Rust that learns from agent workflows which model to use for each request, with interpretable routing decisions. |
 | [Portkey-AI/models](https://github.com/Portkey-AI/models) | 143 | 2025-12-26 | Open pricing and configuration dataset for 2,000+ LLMs across 40+ providers, served through a free no-auth API. It backs cost attribution in the Portkey AI Gateway. |
 | [basetenlabs/baseten-switch](https://github.com/basetenlabs/baseten-switch) | 95 | 2026-07-27 | Beta macOS app and local Go gateway that routes supported AI coding harnesses between their native providers and models served on Baseten, with per-client model mappings. |
+| [ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel) | 34 | 2026-01-16 | MIT-licensed self-hosted AI API gateway in Go and React, with OpenAI- and Anthropic-compatible endpoints, upstream key-pool failover, rate limits, and prepaid usage billing. |
 | [remorses/subrouter](https://github.com/remorses/subrouter) | 15 | 2026-08-26 | Proxy that cycles between your personal AI subscriptions (Claude, ChatGPT, Grok, opencode Go and others) so the next account takes over when one hits its rate limit. |
 
 ### LLM app utilities & typed AI functions
